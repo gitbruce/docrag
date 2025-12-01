@@ -1,0 +1,21 @@
+# Core dependencies
+langchain
+langchain-ollama
+python-dotenv
+
+# Document parsers
+markitdown
+docling
+docx2pdf
+pdfplumber
+
+# OCR and image processing
+surya-ocr
+pillow
+
+# HTTP requests
+requests
+
+# Additional Windows support
+# 注意: surya 和 docling 依赖较多，建议在干净的 python 3.10+ 环境安装
+# Windows 用户可能需要额外安装 Visual C++ Build Tools
